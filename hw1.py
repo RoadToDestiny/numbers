@@ -1,16 +1,16 @@
 k = int(input())
 
-digits = 1
-count = 9
-start = 1
+num_length = 1
+num_count = 9
+start_num = 1
 
-while k > digits * count:
-    k -= digits * count
-    digits += 1
-    count *= 10
-    start *= 10
+while k > num_length * num_count:
+    k -= num_length * num_count
+    num_length += 1
+    num_count *= 10
+    start_num *= 10
 
-number = start + (k - 1) // digits
-digit_index = (k - 1) % digits
+number = start_num + (k - 1) // num_length
+digit_index = (k - 1) % num_length
 
 print(str(number)[digit_index])
